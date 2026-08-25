@@ -1,16 +1,16 @@
-import type { NextConfig } from 'next';
+﻿import type { NextConfig } from 'next';
 
 const transpilePackages = [
-  '@react-toolkit/activity-log',
-  '@react-toolkit/command-palette',
-  '@react-toolkit/confirm-dialog',
-  '@react-toolkit/copy-button',
-  '@react-toolkit/file-uploader',
-  '@react-toolkit/image-compressor',
-  '@react-toolkit/password-strength',
-  '@react-toolkit/product-tour',
-  '@react-toolkit/signature-pad',
-  '@react-toolkit/toast',
+  '@react-toolkitshahan348/activity-log',
+  '@react-toolkitshahan348/command-palette',
+  '@react-toolkitshahan348/confirm-dialog',
+  '@react-toolkitshahan348/copy-button',
+  '@react-toolkitshahan348/file-uploader',
+  '@react-toolkitshahan348/image-compressor',
+  '@react-toolkitshahan348/password-strength',
+  '@react-toolkitshahan348/product-tour',
+  '@react-toolkitshahan348/signature-pad',
+  '@react-toolkitshahan348/toast',
 ];
 
 const nextConfig: NextConfig = {

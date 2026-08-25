@@ -1,5 +1,5 @@
-{
-  "extends": "@react-toolkit/typescript-config/react-library.json",
+﻿{
+  "extends": "@react-toolkitshahan348/typescript-config/react-library.json",
   "compilerOptions": {
     "outDir": "dist",
     "rootDir": "src"

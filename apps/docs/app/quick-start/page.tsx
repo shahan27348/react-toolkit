@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+﻿import type { ReactNode } from 'react';
 import { CodeBlock } from '../../components/CodeBlock';
 
 export default function QuickStartPage(): ReactNode {
@@ -8,11 +8,11 @@ export default function QuickStartPage(): ReactNode {
       <p className="lead">Add a toaster and fire a toast in a few lines.</p>
 
       <h2>1. Install and import styles</h2>
-      <CodeBlock>{`npm install @react-toolkit/toast`}</CodeBlock>
-      <CodeBlock>{`import '@react-toolkit/toast/styles.css';`}</CodeBlock>
+      <CodeBlock>{`npm install @react-toolkitshahan348/toast`}</CodeBlock>
+      <CodeBlock>{`import '@react-toolkitshahan348/toast/styles.css';`}</CodeBlock>
 
       <h2>2. Mount the Toaster</h2>
-      <CodeBlock>{`import { Toaster } from '@react-toolkit/toast';
+      <CodeBlock>{`import { Toaster } from '@react-toolkitshahan348/toast';
 
 export function App() {
   return (
@@ -24,13 +24,13 @@ export function App() {
 }`}</CodeBlock>
 
       <h2>3. Call toast from anywhere</h2>
-      <CodeBlock>{`import { toast } from '@react-toolkit/toast';
+      <CodeBlock>{`import { toast } from '@react-toolkitshahan348/toast';
 
 toast.success('Saved');
 toast.error('Something went wrong');
 
 await toast.promise(save(), {
-  loading: 'Saving…',
+  loading: 'Savingâ€¦',
   success: 'Saved',
   error: 'Save failed',
 });`}</CodeBlock>

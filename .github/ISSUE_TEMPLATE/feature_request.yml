@@ -1,4 +1,4 @@
-name: Feature request
+﻿name: Feature request
 description: Suggest an improvement or new capability for React Toolkit
 title: "[feat]: "
 labels: ["enhancement"]
@@ -14,16 +14,16 @@ body:
       label: Package / area
       description: Where should this feature live?
       options:
-        - "@react-toolkit/file-uploader"
-        - "@react-toolkit/image-compressor"
-        - "@react-toolkit/product-tour"
-        - "@react-toolkit/command-palette"
-        - "@react-toolkit/toast"
-        - "@react-toolkit/confirm-dialog"
-        - "@react-toolkit/activity-log"
-        - "@react-toolkit/password-strength"
-        - "@react-toolkit/signature-pad"
-        - "@react-toolkit/copy-button"
+        - "@react-toolkitshahan348/file-uploader"
+        - "@react-toolkitshahan348/image-compressor"
+        - "@react-toolkitshahan348/product-tour"
+        - "@react-toolkitshahan348/command-palette"
+        - "@react-toolkitshahan348/toast"
+        - "@react-toolkitshahan348/confirm-dialog"
+        - "@react-toolkitshahan348/activity-log"
+        - "@react-toolkitshahan348/password-strength"
+        - "@react-toolkitshahan348/signature-pad"
+        - "@react-toolkitshahan348/copy-button"
         - New package
         - Monorepo / DX / docs
       multiple: false

@@ -1,8 +1,8 @@
-import { useRef } from 'react';
+﻿import { useRef } from 'react';
 import {
   SignaturePad,
   type SignaturePadHandle,
-} from '@react-toolkit/signature-pad';
+} from '@react-toolkitshahan348/signature-pad';
 
 /**
  * Minimal SignaturePad usage.

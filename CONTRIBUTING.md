@@ -1,4 +1,4 @@
-# Contributing to React Toolkit
+﻿# Contributing to React Toolkit
 
 Thanks for helping improve React Toolkit. This guide covers local development, commits, pull requests, and how we build and test.
 
@@ -43,14 +43,14 @@ This installs the **pnpm workspaces** monorepo. Packages live under `packages/`,
 Run a script for a single package:
 
 ```bash
-pnpm --filter @react-toolkit/toast test
-pnpm --filter @react-toolkit/toast build
+pnpm --filter @react-toolkitshahan348/toast test
+pnpm --filter @react-toolkitshahan348/toast build
 ```
 
 ## Project layout
 
 ```
-packages/          # Publishable @react-toolkit/* packages
+packages/          # Publishable @react-toolkitshahan348/* packages
 apps/              # Optional apps / playgrounds
 examples/          # Minimal usage snippets per package
 tooling/           # Shared TypeScript / ESLint configs
@@ -59,8 +59,8 @@ tooling/           # Shared TypeScript / ESLint configs
 
 Each package typically includes:
 
-- `src/` — implementation and tests
-- `package.json` — name `@react-toolkit/<name>`, build and test scripts
+- `src/` â€” implementation and tests
+- `package.json` â€” name `@react-toolkitshahan348/<name>`, build and test scripts
 - TypeScript build via `tsup` and tests via `vitest`
 
 ## Development workflow
@@ -94,7 +94,7 @@ test(confirm-dialog): cover Escape cancellation
 
 Guidelines:
 
-- Scope with the package name when useful (`toast`, `signature-pad`, …)
+- Scope with the package name when useful (`toast`, `signature-pad`, â€¦)
 - Keep the subject under ~72 characters
 - Explain *why* in the body when the change is non-obvious
 - Do not commit secrets, credentials, or local env files
@@ -104,7 +104,7 @@ Guidelines:
 1. Open a PR against the default branch using the [pull request template](./.github/PULL_REQUEST_TEMPLATE.md).
 2. Fill in summary, test plan, and any breaking-change notes.
 3. Ensure CI is green (lint, typecheck, test, build on Node 20).
-4. Keep PRs focused — one concern per PR when practical.
+4. Keep PRs focused â€” one concern per PR when practical.
 5. Respond to review feedback; maintainers may ask for tests or docs updates.
 6. Once approved and CI passes, a maintainer will merge.
 
@@ -124,8 +124,8 @@ pnpm build
 pnpm test
 
 # One package
-pnpm --filter @react-toolkit/copy-button test
-pnpm --filter @react-toolkit/copy-button build
+pnpm --filter @react-toolkitshahan348/copy-button test
+pnpm --filter @react-toolkitshahan348/copy-button build
 ```
 
 Tests use **Vitest** with Testing Library for React components. Prefer testing behavior users rely on over implementation details.
@@ -137,7 +137,7 @@ Use the GitHub issue templates:
 - Bug report
 - Feature request
 
-For security vulnerabilities, do **not** open a public issue — see [SECURITY.md](./SECURITY.md).
+For security vulnerabilities, do **not** open a public issue â€” see [SECURITY.md](./SECURITY.md).
 
 ## License
 

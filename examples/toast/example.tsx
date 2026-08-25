@@ -1,4 +1,4 @@
-import { Toaster, toast } from '@react-toolkit/toast';
+﻿import { Toaster, toast } from '@react-toolkitshahan348/toast';
 
 /**
  * Minimal toast usage.
@@ -20,7 +20,7 @@ export function ToastExample() {
           onClick={() =>
             toast('Heads up', {
               type: 'info',
-              description: 'Client-side only — no API keys required.',
+              description: 'Client-side only â€” no API keys required.',
             })
           }
         >
@@ -30,7 +30,7 @@ export function ToastExample() {
           type="button"
           onClick={() =>
             toast.promise(fakeSave(), {
-              loading: 'Saving…',
+              loading: 'Savingâ€¦',
               success: 'Saved!',
               error: 'Save failed',
             })

@@ -1,11 +1,11 @@
-'use client';
+﻿'use client';
 
-import { ConfirmProvider } from '@react-toolkit/confirm-dialog';
-import { Toaster } from '@react-toolkit/toast';
+import { ConfirmProvider } from '@react-toolkitshahan348/confirm-dialog';
+import { Toaster } from '@react-toolkitshahan348/toast';
 import type { ReactElement, ReactNode } from 'react';
 
-import '@react-toolkit/confirm-dialog/styles.css';
-import '@react-toolkit/toast/styles.css';
+import '@react-toolkitshahan348/confirm-dialog/styles.css';
+import '@react-toolkitshahan348/toast/styles.css';
 
 export function Providers({ children }: { children: ReactNode }): ReactElement {
   return (

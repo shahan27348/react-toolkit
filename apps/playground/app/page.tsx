@@ -1,4 +1,4 @@
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import type { ReactNode } from 'react';
 
 const demos = [
@@ -19,7 +19,7 @@ export default function PlaygroundHomePage(): ReactNode {
     <>
       <h1>Playground</h1>
       <p className="lead">
-        Interactive demos for every <code>@react-toolkit/*</code> package. Pick a component from the
+        Interactive demos for every <code>@react-toolkitshahan348/*</code> package. Pick a component from the
         sidebar or below.
       </p>
       <div className="pg-panel">

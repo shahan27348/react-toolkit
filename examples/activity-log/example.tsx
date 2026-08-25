@@ -1,4 +1,4 @@
-import { ActivityLog, type ActivityEvent } from '@react-toolkit/activity-log';
+﻿import { ActivityLog, type ActivityEvent } from '@react-toolkitshahan348/activity-log';
 
 /**
  * Minimal ActivityLog usage.

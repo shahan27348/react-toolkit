@@ -1,5 +1,5 @@
-{
-  "name": "@react-toolkit/playground",
+﻿{
+  "name": "@react-toolkitshahan348/playground",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -10,16 +10,16 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@react-toolkit/activity-log": "workspace:*",
-    "@react-toolkit/command-palette": "workspace:*",
-    "@react-toolkit/confirm-dialog": "workspace:*",
-    "@react-toolkit/copy-button": "workspace:*",
-    "@react-toolkit/file-uploader": "workspace:*",
-    "@react-toolkit/image-compressor": "workspace:*",
-    "@react-toolkit/password-strength": "workspace:*",
-    "@react-toolkit/product-tour": "workspace:*",
-    "@react-toolkit/signature-pad": "workspace:*",
-    "@react-toolkit/toast": "workspace:*",
+    "@react-toolkitshahan348/activity-log": "workspace:*",
+    "@react-toolkitshahan348/command-palette": "workspace:*",
+    "@react-toolkitshahan348/confirm-dialog": "workspace:*",
+    "@react-toolkitshahan348/copy-button": "workspace:*",
+    "@react-toolkitshahan348/file-uploader": "workspace:*",
+    "@react-toolkitshahan348/image-compressor": "workspace:*",
+    "@react-toolkitshahan348/password-strength": "workspace:*",
+    "@react-toolkitshahan348/product-tour": "workspace:*",
+    "@react-toolkitshahan348/signature-pad": "workspace:*",
+    "@react-toolkitshahan348/toast": "workspace:*",
     "next": "^15.2.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

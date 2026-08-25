@@ -1,8 +1,8 @@
-import { FileUploader } from '@react-toolkit/file-uploader';
+﻿import { FileUploader } from '@react-toolkitshahan348/file-uploader';
 
 /**
  * Minimal FileUploader usage.
- * Provide your own `onUpload` — the package does not upload to a server by itself.
+ * Provide your own `onUpload` â€” the package does not upload to a server by itself.
  */
 export function FileUploaderExample() {
   return (

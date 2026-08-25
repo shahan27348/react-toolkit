@@ -1,4 +1,4 @@
-import { ProductTour } from '@react-toolkit/product-tour';
+﻿import { ProductTour } from '@react-toolkitshahan348/product-tour';
 
 /**
  * Minimal ProductTour usage.

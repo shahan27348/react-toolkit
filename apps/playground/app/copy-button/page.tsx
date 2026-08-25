@@ -1,11 +1,11 @@
-'use client';
+﻿'use client';
 
-import { CopyButton } from '@react-toolkit/copy-button';
+import { CopyButton } from '@react-toolkitshahan348/copy-button';
 import type { ReactElement } from 'react';
 
-import '@react-toolkit/copy-button/styles.css';
+import '@react-toolkitshahan348/copy-button/styles.css';
 
-const SAMPLE = 'npm install @react-toolkit/copy-button';
+const SAMPLE = 'npm install @react-toolkitshahan348/copy-button';
 
 export default function CopyButtonDemoPage(): ReactElement {
   return (

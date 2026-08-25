@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+﻿import type { ReactNode } from 'react';
 import { CodeBlock } from '../../components/CodeBlock';
 
 export default function InstallationPage(): ReactNode {
@@ -10,12 +10,12 @@ export default function InstallationPage(): ReactNode {
       </p>
 
       <h2>npm</h2>
-      <CodeBlock>{`npm install @react-toolkit/toast
-npm install @react-toolkit/confirm-dialog`}</CodeBlock>
+      <CodeBlock>{`npm install @react-toolkitshahan348/toast
+npm install @react-toolkitshahan348/confirm-dialog`}</CodeBlock>
 
       <h2>pnpm / yarn</h2>
-      <CodeBlock>{`pnpm add @react-toolkit/toast
-yarn add @react-toolkit/toast`}</CodeBlock>
+      <CodeBlock>{`pnpm add @react-toolkitshahan348/toast
+yarn add @react-toolkitshahan348/toast`}</CodeBlock>
 
       <h2>Peer dependencies</h2>
       <p>
@@ -28,7 +28,7 @@ yarn add @react-toolkit/toast`}</CodeBlock>
         Import the package stylesheet once at the root of your app (or in the route that uses the
         component):
       </p>
-      <CodeBlock>{`import '@react-toolkit/toast/styles.css';`}</CodeBlock>
+      <CodeBlock>{`import '@react-toolkitshahan348/toast/styles.css';`}</CodeBlock>
 
       <h2>Monorepo (this repo)</h2>
       <p>
@@ -36,7 +36,7 @@ yarn add @react-toolkit/toast`}</CodeBlock>
         root:
       </p>
       <CodeBlock>{`pnpm install
-pnpm --filter @react-toolkit/docs dev`}</CodeBlock>
+pnpm --filter @react-toolkitshahan348/docs dev`}</CodeBlock>
     </>
   );
 }

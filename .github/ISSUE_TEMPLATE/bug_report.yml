@@ -1,4 +1,4 @@
-name: Bug report
+﻿name: Bug report
 description: Report a bug or unexpected behavior in a React Toolkit package
 title: "[bug]: "
 labels: ["bug"]
@@ -15,16 +15,16 @@ body:
       label: Package
       description: Which package is affected?
       options:
-        - "@react-toolkit/file-uploader"
-        - "@react-toolkit/image-compressor"
-        - "@react-toolkit/product-tour"
-        - "@react-toolkit/command-palette"
-        - "@react-toolkit/toast"
-        - "@react-toolkit/confirm-dialog"
-        - "@react-toolkit/activity-log"
-        - "@react-toolkit/password-strength"
-        - "@react-toolkit/signature-pad"
-        - "@react-toolkit/copy-button"
+        - "@react-toolkitshahan348/file-uploader"
+        - "@react-toolkitshahan348/image-compressor"
+        - "@react-toolkitshahan348/product-tour"
+        - "@react-toolkitshahan348/command-palette"
+        - "@react-toolkitshahan348/toast"
+        - "@react-toolkitshahan348/confirm-dialog"
+        - "@react-toolkitshahan348/activity-log"
+        - "@react-toolkitshahan348/password-strength"
+        - "@react-toolkitshahan348/signature-pad"
+        - "@react-toolkitshahan348/copy-button"
         - Monorepo / tooling / other
       multiple: false
     validations:
@@ -62,7 +62,7 @@ body:
       label: Reproduction steps
       description: Minimal steps or a small code snippet that reproduces the issue.
       placeholder: |
-        1. Install @react-toolkit/...
+        1. Install @react-toolkitshahan348/...
         2. Render ...
         3. Click / type ...
         4. See error ...

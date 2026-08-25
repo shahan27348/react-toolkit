@@ -1,9 +1,9 @@
-'use client';
+﻿'use client';
 
-import { ActivityLog, type ActivityEvent } from '@react-toolkit/activity-log';
+import { ActivityLog, type ActivityEvent } from '@react-toolkitshahan348/activity-log';
 import type { ReactElement } from 'react';
 
-import '@react-toolkit/activity-log/styles.css';
+import '@react-toolkitshahan348/activity-log/styles.css';
 
 const now = Date.now();
 
@@ -22,7 +22,7 @@ const events: ActivityEvent[] = [
     action: 'commented on',
     target: 'Pull request #88',
     timestamp: now - 3 * 60 * 60_000,
-    metadata: '“Looks good — ship it.”',
+    metadata: 'â€œLooks good â€” ship it.â€',
   },
   {
     id: '3',

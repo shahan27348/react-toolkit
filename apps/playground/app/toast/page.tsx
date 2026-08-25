@@ -1,6 +1,6 @@
-'use client';
+﻿'use client';
 
-import { toast } from '@react-toolkit/toast';
+import { toast } from '@react-toolkitshahan348/toast';
 import type { ReactElement } from 'react';
 
 export default function ToastDemoPage(): ReactElement {
@@ -23,7 +23,7 @@ export default function ToastDemoPage(): ReactElement {
           <button type="button" className="pg-btn" onClick={() => toast.info('Heads up')}>
             Info
           </button>
-          <button type="button" className="pg-btn" onClick={() => toast.loading('Working…')}>
+          <button type="button" className="pg-btn" onClick={() => toast.loading('Workingâ€¦')}>
             Loading
           </button>
           <button
@@ -41,7 +41,7 @@ export default function ToastDemoPage(): ReactElement {
                   }, 1400);
                 }),
                 {
-                  loading: 'Saving changes…',
+                  loading: 'Saving changesâ€¦',
                   success: 'Changes saved',
                   error: 'Could not save',
                 },

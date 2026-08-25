@@ -8,7 +8,7 @@ importers:
 
   .:
     devDependencies:
-      '@react-toolkit/eslint-config':
+      '@react-toolkitshahan348/eslint-config':
         specifier: workspace:*
         version: link:tooling/eslint-config
       '@testing-library/jest-dom':
@@ -68,34 +68,34 @@ importers:
 
   apps/docs:
     dependencies:
-      '@react-toolkit/activity-log':
+      '@react-toolkitshahan348/activity-log':
         specifier: workspace:*
         version: link:../../packages/activity-log
-      '@react-toolkit/command-palette':
+      '@react-toolkitshahan348/command-palette':
         specifier: workspace:*
         version: link:../../packages/command-palette
-      '@react-toolkit/confirm-dialog':
+      '@react-toolkitshahan348/confirm-dialog':
         specifier: workspace:*
         version: link:../../packages/confirm-dialog
-      '@react-toolkit/copy-button':
+      '@react-toolkitshahan348/copy-button':
         specifier: workspace:*
         version: link:../../packages/copy-button
-      '@react-toolkit/file-uploader':
+      '@react-toolkitshahan348/file-uploader':
         specifier: workspace:*
         version: link:../../packages/file-uploader
-      '@react-toolkit/image-compressor':
+      '@react-toolkitshahan348/image-compressor':
         specifier: workspace:*
         version: link:../../packages/image-compressor
-      '@react-toolkit/password-strength':
+      '@react-toolkitshahan348/password-strength':
         specifier: workspace:*
         version: link:../../packages/password-strength
-      '@react-toolkit/product-tour':
+      '@react-toolkitshahan348/product-tour':
         specifier: workspace:*
         version: link:../../packages/product-tour
-      '@react-toolkit/signature-pad':
+      '@react-toolkitshahan348/signature-pad':
         specifier: workspace:*
         version: link:../../packages/signature-pad
-      '@react-toolkit/toast':
+      '@react-toolkitshahan348/toast':
         specifier: workspace:*
         version: link:../../packages/toast
       next:
@@ -123,34 +123,34 @@ importers:
 
   apps/playground:
     dependencies:
-      '@react-toolkit/activity-log':
+      '@react-toolkitshahan348/activity-log':
         specifier: workspace:*
         version: link:../../packages/activity-log
-      '@react-toolkit/command-palette':
+      '@react-toolkitshahan348/command-palette':
         specifier: workspace:*
         version: link:../../packages/command-palette
-      '@react-toolkit/confirm-dialog':
+      '@react-toolkitshahan348/confirm-dialog':
         specifier: workspace:*
         version: link:../../packages/confirm-dialog
-      '@react-toolkit/copy-button':
+      '@react-toolkitshahan348/copy-button':
         specifier: workspace:*
         version: link:../../packages/copy-button
-      '@react-toolkit/file-uploader':
+      '@react-toolkitshahan348/file-uploader':
         specifier: workspace:*
         version: link:../../packages/file-uploader
-      '@react-toolkit/image-compressor':
+      '@react-toolkitshahan348/image-compressor':
         specifier: workspace:*
         version: link:../../packages/image-compressor
-      '@react-toolkit/password-strength':
+      '@react-toolkitshahan348/password-strength':
         specifier: workspace:*
         version: link:../../packages/password-strength
-      '@react-toolkit/product-tour':
+      '@react-toolkitshahan348/product-tour':
         specifier: workspace:*
         version: link:../../packages/product-tour
-      '@react-toolkit/signature-pad':
+      '@react-toolkitshahan348/signature-pad':
         specifier: workspace:*
         version: link:../../packages/signature-pad
-      '@react-toolkit/toast':
+      '@react-toolkitshahan348/toast':
         specifier: workspace:*
         version: link:../../packages/toast
       next:
@@ -185,7 +185,7 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.8(react@19.2.8)
     devDependencies:
-      '@react-toolkit/typescript-config':
+      '@react-toolkitshahan348/typescript-config':
         specifier: workspace:*
         version: link:../../tooling/typescript-config
 
@@ -198,7 +198,7 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.8(react@19.2.8)
     devDependencies:
-      '@react-toolkit/typescript-config':
+      '@react-toolkitshahan348/typescript-config':
         specifier: workspace:*
         version: link:../../tooling/typescript-config
 
@@ -211,7 +211,7 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.8(react@19.2.8)
     devDependencies:
-      '@react-toolkit/typescript-config':
+      '@react-toolkitshahan348/typescript-config':
         specifier: workspace:*
         version: link:../../tooling/typescript-config
 
@@ -224,7 +224,7 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.8(react@19.2.8)
     devDependencies:
-      '@react-toolkit/typescript-config':
+      '@react-toolkitshahan348/typescript-config':
         specifier: workspace:*
         version: link:../../tooling/typescript-config
 
@@ -237,7 +237,7 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.8(react@19.2.8)
     devDependencies:
-      '@react-toolkit/typescript-config':
+      '@react-toolkitshahan348/typescript-config':
         specifier: workspace:*
         version: link:../../tooling/typescript-config
 
@@ -250,7 +250,7 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.8(react@19.2.8)
     devDependencies:
-      '@react-toolkit/typescript-config':
+      '@react-toolkitshahan348/typescript-config':
         specifier: workspace:*
         version: link:../../tooling/typescript-config
 
@@ -263,7 +263,7 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.8(react@19.2.8)
     devDependencies:
-      '@react-toolkit/typescript-config':
+      '@react-toolkitshahan348/typescript-config':
         specifier: workspace:*
         version: link:../../tooling/typescript-config
 
@@ -276,7 +276,7 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.8(react@19.2.8)
     devDependencies:
-      '@react-toolkit/typescript-config':
+      '@react-toolkitshahan348/typescript-config':
         specifier: workspace:*
         version: link:../../tooling/typescript-config
 
@@ -289,7 +289,7 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.8(react@19.2.8)
     devDependencies:
-      '@react-toolkit/typescript-config':
+      '@react-toolkitshahan348/typescript-config':
         specifier: workspace:*
         version: link:../../tooling/typescript-config
 
@@ -302,7 +302,7 @@ importers:
         specifier: ^18.0.0 || ^19.0.0
         version: 19.2.8(react@19.2.8)
     devDependencies:
-      '@react-toolkit/typescript-config':
+      '@react-toolkitshahan348/typescript-config':
         specifier: workspace:*
         version: link:../../tooling/typescript-config
 

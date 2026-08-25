@@ -1,9 +1,9 @@
-'use client';
+﻿'use client';
 
-import { SignaturePad, type SignaturePadHandle } from '@react-toolkit/signature-pad';
+import { SignaturePad, type SignaturePadHandle } from '@react-toolkitshahan348/signature-pad';
 import { useRef, useState, type ReactElement } from 'react';
 
-import '@react-toolkit/signature-pad/styles.css';
+import '@react-toolkitshahan348/signature-pad/styles.css';
 
 export default function SignaturePadDemoPage(): ReactElement {
   const padRef = useRef<SignaturePadHandle>(null);

@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+﻿import type { ReactNode } from 'react';
 import { CodeBlock } from '../../../components/CodeBlock';
 
 export default function ActivityLogDocsPage(): ReactNode {
@@ -8,11 +8,11 @@ export default function ActivityLogDocsPage(): ReactNode {
       <p className="lead">Activity and audit log timeline with optional day grouping.</p>
 
       <h2>Install</h2>
-      <CodeBlock>{`npm install @react-toolkit/activity-log`}</CodeBlock>
+      <CodeBlock>{`npm install @react-toolkitshahan348/activity-log`}</CodeBlock>
 
       <h2>Basic usage</h2>
-      <CodeBlock>{`import { ActivityLog } from '@react-toolkit/activity-log';
-import '@react-toolkit/activity-log/styles.css';
+      <CodeBlock>{`import { ActivityLog } from '@react-toolkitshahan348/activity-log';
+import '@react-toolkitshahan348/activity-log/styles.css';
 
 <ActivityLog
   groupByDate

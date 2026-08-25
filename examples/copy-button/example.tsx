@@ -1,8 +1,8 @@
-import { CopyButton } from '@react-toolkit/copy-button';
+﻿import { CopyButton } from '@react-toolkitshahan348/copy-button';
 
 /**
  * Minimal CopyButton usage.
- * Uses the Clipboard API in the browser — no backend required.
+ * Uses the Clipboard API in the browser â€” no backend required.
  */
 export function CopyButtonExample() {
   const text = 'Hello world';

@@ -1,9 +1,9 @@
-'use client';
+﻿'use client';
 
-import { CommandPalette, type CommandItem } from '@react-toolkit/command-palette';
+import { CommandPalette, type CommandItem } from '@react-toolkitshahan348/command-palette';
 import { useMemo, useState, type ReactElement } from 'react';
 
-import '@react-toolkit/command-palette/styles.css';
+import '@react-toolkitshahan348/command-palette/styles.css';
 
 export default function CommandPaletteDemoPage(): ReactElement {
   const [open, setOpen] = useState(false);
@@ -64,7 +64,7 @@ export default function CommandPaletteDemoPage(): ReactElement {
         open={open}
         onOpenChange={setOpen}
         commands={commands}
-        placeholder="Type a command…"
+        placeholder="Type a commandâ€¦"
         onSelect={(command) => console.log('selected', command.id)}
       />
     </>

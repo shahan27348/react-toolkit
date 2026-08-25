@@ -1,9 +1,9 @@
-'use client';
+﻿'use client';
 
-import { FileUploader } from '@react-toolkit/file-uploader';
+import { FileUploader } from '@react-toolkitshahan348/file-uploader';
 import type { ReactElement } from 'react';
 
-import '@react-toolkit/file-uploader/styles.css';
+import '@react-toolkitshahan348/file-uploader/styles.css';
 
 async function simulateUpload(
   _file: File,
@@ -26,7 +26,7 @@ export default function FileUploaderDemoPage(): ReactElement {
           maxSize={8 * 1024 * 1024}
           maxFiles={5}
           label="Drop files here or click to browse"
-          hint="Images, PDF, or text · max 8 MB"
+          hint="Images, PDF, or text Â· max 8 MB"
           onUpload={simulateUpload}
         />
       </div>

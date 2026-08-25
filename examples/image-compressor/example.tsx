@@ -1,8 +1,8 @@
-import { ImageCompressor, compressImage } from '@react-toolkit/image-compressor';
+﻿import { ImageCompressor, compressImage } from '@react-toolkitshahan348/image-compressor';
 
 /**
  * Minimal ImageCompressor usage (UI) and programmatic compressImage helper.
- * Compression runs entirely in the browser — no API keys required.
+ * Compression runs entirely in the browser â€” no API keys required.
  */
 export function ImageCompressorExample() {
   return (
@@ -19,7 +19,7 @@ export function ImageCompressorExample() {
         for (const result of results) {
           console.log(
             result.file.name,
-            `${result.originalSize} → ${result.compressedSize} bytes`,
+            `${result.originalSize} â†’ ${result.compressedSize} bytes`,
             result.previewUrl,
           );
         }

@@ -1,9 +1,9 @@
-'use client';
+﻿'use client';
 
-import { clearTourCompleted, ProductTour } from '@react-toolkit/product-tour';
+import { clearTourCompleted, ProductTour } from '@react-toolkitshahan348/product-tour';
 import { useState, type ReactElement } from 'react';
 
-import '@react-toolkit/product-tour/styles.css';
+import '@react-toolkitshahan348/product-tour/styles.css';
 
 const STORAGE_KEY = 'rt-playground-product-tour';
 

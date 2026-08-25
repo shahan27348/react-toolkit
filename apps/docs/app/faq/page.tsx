@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+﻿import type { ReactNode } from 'react';
 import { CodeBlock } from '../../components/CodeBlock';
 
 export default function FaqPage(): ReactNode {
@@ -12,7 +12,7 @@ export default function FaqPage(): ReactNode {
 
       <h2>Why is CSS a separate import?</h2>
       <p>
-        Keeping styles on <code>@react-toolkit/&lt;name&gt;/styles.css</code> lets bundlers tree-shake
+        Keeping styles on <code>@react-toolkitshahan348/&lt;name&gt;/styles.css</code> lets bundlers tree-shake
         JS cleanly and gives you an explicit place to override theme CSS.
       </p>
 
@@ -23,7 +23,7 @@ export default function FaqPage(): ReactNode {
         a client or server layout as needed.
       </p>
       <CodeBlock>{`const nextConfig = {
-  transpilePackages: ['@react-toolkit/toast'],
+  transpilePackages: ['@react-toolkitshahan348/toast'],
 };`}</CodeBlock>
 
       <h2>Do these packages call AI or network APIs?</h2>
@@ -34,8 +34,8 @@ export default function FaqPage(): ReactNode {
 
       <h2>Where can I try demos?</h2>
       <p>
-        Use the <code>@react-toolkit/playground</code> app in this monorepo (
-        <code>pnpm --filter @react-toolkit/playground dev</code>, port 3001).
+        Use the <code>@react-toolkitshahan348/playground</code> app in this monorepo (
+        <code>pnpm --filter @react-toolkitshahan348/playground dev</code>, port 3001).
       </p>
     </>
   );

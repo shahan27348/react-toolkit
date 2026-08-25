@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+﻿import type { ReactNode } from 'react';
 import { CodeBlock } from '../../../components/CodeBlock';
 
 export default function ProductTourDocsPage(): ReactNode {
@@ -8,11 +8,11 @@ export default function ProductTourDocsPage(): ReactNode {
       <p className="lead">Step-by-step product tour and onboarding with spotlight targets.</p>
 
       <h2>Install</h2>
-      <CodeBlock>{`npm install @react-toolkit/product-tour`}</CodeBlock>
+      <CodeBlock>{`npm install @react-toolkitshahan348/product-tour`}</CodeBlock>
 
       <h2>Basic usage</h2>
-      <CodeBlock>{`import { ProductTour } from '@react-toolkit/product-tour';
-import '@react-toolkit/product-tour/styles.css';
+      <CodeBlock>{`import { ProductTour } from '@react-toolkitshahan348/product-tour';
+import '@react-toolkitshahan348/product-tour/styles.css';
 
 <div id="tour-nav">Navigation</div>
 <div id="tour-actions">Actions</div>

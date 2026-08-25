@@ -1,4 +1,4 @@
-{
+﻿{
   "name": "react-toolkit",
   "private": true,
   "version": "0.1.0",
@@ -20,7 +20,7 @@
     "clean": "turbo run clean && rimraf node_modules"
   },
   "devDependencies": {
-    "@react-toolkit/eslint-config": "workspace:*",
+    "@react-toolkitshahan348/eslint-config": "workspace:*",
     "@testing-library/jest-dom": "^6.6.3",
     "@testing-library/react": "^16.2.0",
     "@testing-library/user-event": "^14.6.1",

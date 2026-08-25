@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+﻿import type { ReactNode } from 'react';
 import { CodeBlock } from '../../../components/CodeBlock';
 
 export default function PasswordStrengthDocsPage(): ReactNode {
@@ -8,12 +8,12 @@ export default function PasswordStrengthDocsPage(): ReactNode {
       <p className="lead">Accessible password strength meter with rule checklist scoring.</p>
 
       <h2>Install</h2>
-      <CodeBlock>{`npm install @react-toolkit/password-strength`}</CodeBlock>
+      <CodeBlock>{`npm install @react-toolkitshahan348/password-strength`}</CodeBlock>
 
       <h2>Basic usage</h2>
       <CodeBlock>{`import { useState } from 'react';
-import { PasswordStrength } from '@react-toolkit/password-strength';
-import '@react-toolkit/password-strength/styles.css';
+import { PasswordStrength } from '@react-toolkitshahan348/password-strength';
+import '@react-toolkitshahan348/password-strength/styles.css';
 
 function Example() {
   const [password, setPassword] = useState('');

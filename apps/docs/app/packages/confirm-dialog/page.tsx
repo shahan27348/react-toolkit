@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+﻿import type { ReactNode } from 'react';
 import { CodeBlock } from '../../../components/CodeBlock';
 
 export default function ConfirmDialogDocsPage(): ReactNode {
@@ -8,11 +8,11 @@ export default function ConfirmDialogDocsPage(): ReactNode {
       <p className="lead">Promise-based confirm and alert dialogs for React.</p>
 
       <h2>Install</h2>
-      <CodeBlock>{`npm install @react-toolkit/confirm-dialog`}</CodeBlock>
+      <CodeBlock>{`npm install @react-toolkitshahan348/confirm-dialog`}</CodeBlock>
 
       <h2>Basic usage</h2>
-      <CodeBlock>{`import { ConfirmProvider, confirm, alert } from '@react-toolkit/confirm-dialog';
-import '@react-toolkit/confirm-dialog/styles.css';
+      <CodeBlock>{`import { ConfirmProvider, confirm, alert } from '@react-toolkitshahan348/confirm-dialog';
+import '@react-toolkitshahan348/confirm-dialog/styles.css';
 
 <ConfirmProvider>
   <App />
@@ -24,7 +24,7 @@ const ok = await confirm({
   description: 'This cannot be undone.',
   destructive: true,
 });
-if (ok) { /* … */ }
+if (ok) { /* â€¦ */ }
 
 await alert({ title: 'Done', description: 'Your changes were saved.' });`}</CodeBlock>
 

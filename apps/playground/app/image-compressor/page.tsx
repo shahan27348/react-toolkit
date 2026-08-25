@@ -1,9 +1,9 @@
-'use client';
+﻿'use client';
 
-import { ImageCompressor } from '@react-toolkit/image-compressor';
+import { ImageCompressor } from '@react-toolkitshahan348/image-compressor';
 import type { ReactElement } from 'react';
 
-import '@react-toolkit/image-compressor/styles.css';
+import '@react-toolkitshahan348/image-compressor/styles.css';
 
 export default function ImageCompressorDemoPage(): ReactElement {
   return (

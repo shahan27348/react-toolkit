@@ -1,9 +1,9 @@
-import { useState } from 'react';
-import { PasswordStrength, evaluatePassword } from '@react-toolkit/password-strength';
+﻿import { useState } from 'react';
+import { PasswordStrength, evaluatePassword } from '@react-toolkitshahan348/password-strength';
 
 /**
  * Minimal PasswordStrength usage.
- * Scoring runs entirely in the browser — no network or API keys.
+ * Scoring runs entirely in the browser â€” no network or API keys.
  */
 export function PasswordStrengthExample() {
   const [password, setPassword] = useState('');

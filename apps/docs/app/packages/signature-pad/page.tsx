@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+﻿import type { ReactNode } from 'react';
 import { CodeBlock } from '../../../components/CodeBlock';
 
 export default function SignaturePadDocsPage(): ReactNode {
@@ -11,12 +11,12 @@ export default function SignaturePadDocsPage(): ReactNode {
       </p>
 
       <h2>Install</h2>
-      <CodeBlock>{`npm install @react-toolkit/signature-pad`}</CodeBlock>
+      <CodeBlock>{`npm install @react-toolkitshahan348/signature-pad`}</CodeBlock>
 
       <h2>Basic usage</h2>
       <CodeBlock>{`import { useRef } from 'react';
-import { SignaturePad, type SignaturePadHandle } from '@react-toolkit/signature-pad';
-import '@react-toolkit/signature-pad/styles.css';
+import { SignaturePad, type SignaturePadHandle } from '@react-toolkitshahan348/signature-pad';
+import '@react-toolkitshahan348/signature-pad/styles.css';
 
 function Example() {
   const ref = useRef<SignaturePadHandle>(null);
@@ -50,7 +50,7 @@ function Example() {
             <td>
               <code>width</code> / <code>height</code>
             </td>
-            <td>Logical canvas size (defaults 400×200).</td>
+            <td>Logical canvas size (defaults 400Ã—200).</td>
           </tr>
           <tr>
             <td>

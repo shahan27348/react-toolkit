@@ -1,17 +1,17 @@
-{
-  "name": "@react-toolkit/confirm-dialog",
+﻿{
+  "name": "@react-toolkitshahan348/confirm-dialog",
   "version": "0.1.0",
   "description": "Promise-based confirm and alert dialogs for React",
   "license": "MIT",
   "keywords": ["react", "confirm", "dialog", "modal"],
   "repository": {
     "type": "git",
-    "url": "https://github.com/react-toolkit/react-toolkit.git",
+    "url": "https://github.com/shahan27348/react-toolkit.git",
     "directory": "packages/confirm-dialog"
   },
-  "homepage": "https://github.com/react-toolkit/react-toolkit/tree/main/packages/confirm-dialog#readme",
+  "homepage": "https://github.com/shahan27348/react-toolkit/tree/main/packages/confirm-dialog#readme",
   "bugs": {
-    "url": "https://github.com/react-toolkit/react-toolkit/issues"
+    "url": "https://github.com/shahan27348/react-toolkit/issues"
   },
   "type": "module",
   "sideEffects": ["**/*.css"],
@@ -24,7 +24,7 @@
   },
   "types": "./dist/index.d.ts",
   "module": "./dist/index.js",
-  "files": ["dist"],
+  "files": ["dist", "README.md"],
   "scripts": {
     "build": "tsup && node ../../scripts/copy-css.mjs styles.css",
     "dev": "tsup --watch",
@@ -39,7 +39,7 @@
     "react-dom": "^18.0.0 || ^19.0.0"
   },
   "devDependencies": {
-    "@react-toolkit/typescript-config": "workspace:*"
+    "@react-toolkitshahan348/typescript-config": "workspace:*"
   },
   "publishConfig": {
     "access": "public"

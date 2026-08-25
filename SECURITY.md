@@ -1,4 +1,4 @@
-# Security Policy
+﻿# Security Policy
 
 ## Supported versions
 
@@ -7,7 +7,7 @@
 | 0.1.x | Yes |
 | < 0.1 | No |
 
-We currently support the latest published `0.1.x` line of `@react-toolkit/*` packages. Security fixes are released as patch updates when possible.
+We currently support the latest published `0.1.x` line of `@react-toolkitshahan348/*` packages. Security fixes are released as patch updates when possible.
 
 ## Reporting a vulnerability
 
@@ -17,7 +17,7 @@ Instead, email the maintainers at:
 
 **security@react-toolkit.dev**
 
-*(If this address is not yet active for your fork or organization, open a private security advisory on GitHub: **Security → Advisories → Report a vulnerability**, or contact the repository owners directly.)*
+*(If this address is not yet active for your fork or organization, open a private security advisory on GitHub: **Security â†’ Advisories â†’ Report a vulnerability**, or contact the repository owners directly.)*
 
 Include as much of the following as you can:
 

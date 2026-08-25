@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+﻿import type { ReactNode } from 'react';
 import { CodeBlock } from '../../../components/CodeBlock';
 
 export default function FileUploaderDocsPage(): ReactNode {
@@ -11,11 +11,11 @@ export default function FileUploaderDocsPage(): ReactNode {
       </p>
 
       <h2>Install</h2>
-      <CodeBlock>{`npm install @react-toolkit/file-uploader`}</CodeBlock>
+      <CodeBlock>{`npm install @react-toolkitshahan348/file-uploader`}</CodeBlock>
 
       <h2>Basic usage</h2>
-      <CodeBlock>{`import { FileUploader } from '@react-toolkit/file-uploader';
-import '@react-toolkit/file-uploader/styles.css';
+      <CodeBlock>{`import { FileUploader } from '@react-toolkitshahan348/file-uploader';
+import '@react-toolkitshahan348/file-uploader/styles.css';
 
 <FileUploader
   accept="image/*,.pdf"
@@ -45,7 +45,7 @@ import '@react-toolkit/file-uploader/styles.css';
             <td>
               <code>(file, helpers) =&gt; Promise&lt;void&gt;</code>
             </td>
-            <td>Required. Call <code>helpers.onProgress(0–100)</code>.</td>
+            <td>Required. Call <code>helpers.onProgress(0â€“100)</code>.</td>
           </tr>
           <tr>
             <td>

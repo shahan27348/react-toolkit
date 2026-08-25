@@ -1,5 +1,5 @@
-import { useState } from 'react';
-import { CommandPalette, type CommandItem } from '@react-toolkit/command-palette';
+﻿import { useState } from 'react';
+import { CommandPalette, type CommandItem } from '@react-toolkitshahan348/command-palette';
 
 /**
  * Minimal CommandPalette usage.
@@ -20,7 +20,7 @@ export function CommandPaletteExample() {
     {
       id: 'save',
       label: 'Save',
-      shortcut: '⌘S',
+      shortcut: 'âŒ˜S',
       group: 'File',
       action: () => console.log('Save'),
     },
@@ -42,7 +42,7 @@ export function CommandPaletteExample() {
         open={open}
         onOpenChange={setOpen}
         commands={commands}
-        placeholder="Type a command…"
+        placeholder="Type a commandâ€¦"
         onSelect={(cmd) => console.log('Selected', cmd.id)}
       />
     </>

@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+﻿import type { ReactNode } from 'react';
 import { CodeBlock } from '../../../components/CodeBlock';
 
 export default function ImageCompressorDocsPage(): ReactNode {
@@ -10,11 +10,11 @@ export default function ImageCompressorDocsPage(): ReactNode {
       </p>
 
       <h2>Install</h2>
-      <CodeBlock>{`npm install @react-toolkit/image-compressor`}</CodeBlock>
+      <CodeBlock>{`npm install @react-toolkitshahan348/image-compressor`}</CodeBlock>
 
       <h2>Basic usage</h2>
-      <CodeBlock>{`import { ImageCompressor } from '@react-toolkit/image-compressor';
-import '@react-toolkit/image-compressor/styles.css';
+      <CodeBlock>{`import { ImageCompressor } from '@react-toolkitshahan348/image-compressor';
+import '@react-toolkitshahan348/image-compressor/styles.css';
 
 <ImageCompressor
   options={{ quality: 0.8, maxWidth: 1600, mimeType: 'image/webp' }}
@@ -78,7 +78,7 @@ import '@react-toolkit/image-compressor/styles.css';
       <h2>Accessibility</h2>
       <p>
         Provide a clear <code>aria-label</code> for the file picker. Progress and error messages are
-        shown in the component UI — keep them visible.
+        shown in the component UI â€” keep them visible.
       </p>
     </>
   );

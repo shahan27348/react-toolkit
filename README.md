@@ -1,59 +1,59 @@
-# React Toolkit
+﻿# React Toolkit
 
 A collection of production-ready React components and utilities.
 
 **Recommended repository name:** [`react-toolkit`](https://github.com/)
 
-Fully **client-side** — no AI services, API keys, or backend accounts required. Every package runs in the browser (or your own upload handlers) so you stay in control of data and infrastructure.
+Fully **client-side** â€” no AI services, API keys, or backend accounts required. Every package runs in the browser (or your own upload handlers) so you stay in control of data and infrastructure.
 
 Built as a **pnpm workspaces** monorepo orchestrated with **Turborepo**.
 
 ## Features
 
-- **Modular packages** — install only what you need under the `@react-toolkit/*` scope
-- **TypeScript-first** — typed APIs and modern React patterns
-- **Accessible by default** — keyboard support, ARIA roles, and focus management where it matters
-- **Zero mandatory backends** — file uploads, toasts, dialogs, compression, and more stay on the client unless you wire your own network layer
-- **Monorepo DX** — shared tooling, parallel builds, and a single command surface via Turborepo
+- **Modular packages** â€” install only what you need under the `@react-toolkitshahan348/*` scope
+- **TypeScript-first** â€” typed APIs and modern React patterns
+- **Accessible by default** â€” keyboard support, ARIA roles, and focus management where it matters
+- **Zero mandatory backends** â€” file uploads, toasts, dialogs, compression, and more stay on the client unless you wire your own network layer
+- **Monorepo DX** â€” shared tooling, parallel builds, and a single command surface via Turborepo
 
 ## Installation
 
 Install packages individually from npm. Peer dependency: **React 18+** (React 19 supported).
 
 ```bash
-npm install @react-toolkit/file-uploader
-npm install @react-toolkit/image-compressor
-npm install @react-toolkit/product-tour
-npm install @react-toolkit/command-palette
-npm install @react-toolkit/toast
-npm install @react-toolkit/confirm-dialog
-npm install @react-toolkit/activity-log
-npm install @react-toolkit/password-strength
-npm install @react-toolkit/signature-pad
-npm install @react-toolkit/copy-button
+npm install @react-toolkitshahan348/file-uploader
+npm install @react-toolkitshahan348/image-compressor
+npm install @react-toolkitshahan348/product-tour
+npm install @react-toolkitshahan348/command-palette
+npm install @react-toolkitshahan348/toast
+npm install @react-toolkitshahan348/confirm-dialog
+npm install @react-toolkitshahan348/activity-log
+npm install @react-toolkitshahan348/password-strength
+npm install @react-toolkitshahan348/signature-pad
+npm install @react-toolkitshahan348/copy-button
 ```
 
 Or with pnpm / yarn:
 
 ```bash
-pnpm add @react-toolkit/toast
-yarn add @react-toolkit/toast
+pnpm add @react-toolkitshahan348/toast
+yarn add @react-toolkitshahan348/toast
 ```
 
 ## Packages
 
 | Package | Description | npm |
 | --- | --- | --- |
-| `@react-toolkit/file-uploader` | Drag-and-drop file uploader with progress, previews, and validation | `npm install @react-toolkit/file-uploader` |
-| `@react-toolkit/image-compressor` | Browser-based image compression with resize and WebP support | `npm install @react-toolkit/image-compressor` |
-| `@react-toolkit/product-tour` | Step-by-step product tour and onboarding | `npm install @react-toolkit/product-tour` |
-| `@react-toolkit/command-palette` | Accessible Cmd/Ctrl+K command palette | `npm install @react-toolkit/command-palette` |
-| `@react-toolkit/toast` | Promise-aware toast notifications | `npm install @react-toolkit/toast` |
-| `@react-toolkit/confirm-dialog` | Promise-based confirm and alert dialogs | `npm install @react-toolkit/confirm-dialog` |
-| `@react-toolkit/activity-log` | Activity and audit log timeline | `npm install @react-toolkit/activity-log` |
-| `@react-toolkit/password-strength` | Accessible password strength meter | `npm install @react-toolkit/password-strength` |
-| `@react-toolkit/signature-pad` | Digital signature pad (mouse, touch, pen) | `npm install @react-toolkit/signature-pad` |
-| `@react-toolkit/copy-button` | Accessible copy-to-clipboard button | `npm install @react-toolkit/copy-button` |
+| `@react-toolkitshahan348/file-uploader` | Drag-and-drop file uploader with progress, previews, and validation | `npm install @react-toolkitshahan348/file-uploader` |
+| `@react-toolkitshahan348/image-compressor` | Browser-based image compression with resize and WebP support | `npm install @react-toolkitshahan348/image-compressor` |
+| `@react-toolkitshahan348/product-tour` | Step-by-step product tour and onboarding | `npm install @react-toolkitshahan348/product-tour` |
+| `@react-toolkitshahan348/command-palette` | Accessible Cmd/Ctrl+K command palette | `npm install @react-toolkitshahan348/command-palette` |
+| `@react-toolkitshahan348/toast` | Promise-aware toast notifications | `npm install @react-toolkitshahan348/toast` |
+| `@react-toolkitshahan348/confirm-dialog` | Promise-based confirm and alert dialogs | `npm install @react-toolkitshahan348/confirm-dialog` |
+| `@react-toolkitshahan348/activity-log` | Activity and audit log timeline | `npm install @react-toolkitshahan348/activity-log` |
+| `@react-toolkitshahan348/password-strength` | Accessible password strength meter | `npm install @react-toolkitshahan348/password-strength` |
+| `@react-toolkitshahan348/signature-pad` | Digital signature pad (mouse, touch, pen) | `npm install @react-toolkitshahan348/signature-pad` |
+| `@react-toolkitshahan348/copy-button` | Accessible copy-to-clipboard button | `npm install @react-toolkitshahan348/copy-button` |
 
 ## Examples
 
@@ -75,7 +75,7 @@ Minimal usage snippets live in [`examples/`](./examples):
 ### Quick start
 
 ```tsx
-import { Toaster, toast } from '@react-toolkit/toast';
+import { Toaster, toast } from '@react-toolkitshahan348/toast';
 
 function App() {
   return (
@@ -135,4 +135,4 @@ Contributions are welcome. Please read [`CONTRIBUTING.md`](./CONTRIBUTING.md) an
 
 ## License
 
-[MIT](./LICENSE) © React Toolkit Contributors
+[MIT](./LICENSE) Â© React Toolkit Contributors

@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+﻿import type { ReactNode } from 'react';
 import { CodeBlock } from '../../../components/CodeBlock';
 
 export default function CopyButtonDocsPage(): ReactNode {
@@ -8,13 +8,13 @@ export default function CopyButtonDocsPage(): ReactNode {
       <p className="lead">Accessible copy-to-clipboard button with idle / copied feedback.</p>
 
       <h2>Install</h2>
-      <CodeBlock>{`npm install @react-toolkit/copy-button`}</CodeBlock>
+      <CodeBlock>{`npm install @react-toolkitshahan348/copy-button`}</CodeBlock>
 
       <h2>Basic usage</h2>
-      <CodeBlock>{`import { CopyButton } from '@react-toolkit/copy-button';
-import '@react-toolkit/copy-button/styles.css';
+      <CodeBlock>{`import { CopyButton } from '@react-toolkitshahan348/copy-button';
+import '@react-toolkitshahan348/copy-button/styles.css';
 
-<CopyButton text="npm install @react-toolkit/copy-button" />`}</CodeBlock>
+<CopyButton text="npm install @react-toolkitshahan348/copy-button" />`}</CodeBlock>
 
       <h2>Key props / API</h2>
       <table className="api-table">

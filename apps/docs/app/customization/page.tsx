@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+﻿import type { ReactNode } from 'react';
 import { CodeBlock } from '../../components/CodeBlock';
 
 export default function CustomizationPage(): ReactNode {
@@ -12,7 +12,7 @@ export default function CustomizationPage(): ReactNode {
 
       <h2>Import order</h2>
       <p>Load package CSS before your theme overrides so you can redefine rules:</p>
-      <CodeBlock>{`import '@react-toolkit/toast/styles.css';
+      <CodeBlock>{`import '@react-toolkitshahan348/toast/styles.css';
 import './app-theme.css';`}</CodeBlock>
 
       <h2>className and style</h2>

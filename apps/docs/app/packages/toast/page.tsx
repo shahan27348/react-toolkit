@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+﻿import type { ReactNode } from 'react';
 import { CodeBlock } from '../../../components/CodeBlock';
 
 export default function ToastDocsPage(): ReactNode {
@@ -8,11 +8,11 @@ export default function ToastDocsPage(): ReactNode {
       <p className="lead">Promise-aware toast notifications with positions, actions, and types.</p>
 
       <h2>Install</h2>
-      <CodeBlock>{`npm install @react-toolkit/toast`}</CodeBlock>
+      <CodeBlock>{`npm install @react-toolkitshahan348/toast`}</CodeBlock>
 
       <h2>Basic usage</h2>
-      <CodeBlock>{`import { toast, Toaster } from '@react-toolkit/toast';
-import '@react-toolkit/toast/styles.css';
+      <CodeBlock>{`import { toast, Toaster } from '@react-toolkitshahan348/toast';
+import '@react-toolkitshahan348/toast/styles.css';
 
 <>
   <Toaster position="top-right" />
@@ -20,7 +20,7 @@ import '@react-toolkit/toast/styles.css';
   <button
     onClick={() =>
       toast.promise(fetch('/api'), {
-        loading: 'Loading…',
+        loading: 'Loadingâ€¦',
         success: 'Done',
         error: 'Failed',
       })
@@ -49,7 +49,7 @@ import '@react-toolkit/toast/styles.css';
             <td>
               <code>toast.promise</code>
             </td>
-            <td>loading → success/error messaging.</td>
+            <td>loading â†’ success/error messaging.</td>
           </tr>
           <tr>
             <td>

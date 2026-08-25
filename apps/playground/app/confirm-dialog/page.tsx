@@ -1,6 +1,6 @@
-'use client';
+﻿'use client';
 
-import { alert, confirm } from '@react-toolkit/confirm-dialog';
+import { alert, confirm } from '@react-toolkitshahan348/confirm-dialog';
 import { useState, type ReactElement } from 'react';
 
 export default function ConfirmDialogDemoPage(): ReactElement {

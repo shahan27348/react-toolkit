@@ -1,9 +1,9 @@
-'use client';
+﻿'use client';
 
-import { PasswordStrength } from '@react-toolkit/password-strength';
+import { PasswordStrength } from '@react-toolkitshahan348/password-strength';
 import { useState, type ReactElement } from 'react';
 
-import '@react-toolkit/password-strength/styles.css';
+import '@react-toolkitshahan348/password-strength/styles.css';
 
 export default function PasswordStrengthDemoPage(): ReactElement {
   const [password, setPassword] = useState('');

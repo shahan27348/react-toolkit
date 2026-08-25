@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+﻿import type { ReactNode } from 'react';
 import { CodeBlock } from '../../../components/CodeBlock';
 
 export default function CommandPaletteDocsPage(): ReactNode {
@@ -8,11 +8,11 @@ export default function CommandPaletteDocsPage(): ReactNode {
       <p className="lead">Accessible Cmd/Ctrl+K command palette with fuzzy search and recents.</p>
 
       <h2>Install</h2>
-      <CodeBlock>{`npm install @react-toolkit/command-palette`}</CodeBlock>
+      <CodeBlock>{`npm install @react-toolkitshahan348/command-palette`}</CodeBlock>
 
       <h2>Basic usage</h2>
-      <CodeBlock>{`import { CommandPalette } from '@react-toolkit/command-palette';
-import '@react-toolkit/command-palette/styles.css';
+      <CodeBlock>{`import { CommandPalette } from '@react-toolkitshahan348/command-palette';
+import '@react-toolkitshahan348/command-palette/styles.css';
 
 <CommandPalette
   commands={[

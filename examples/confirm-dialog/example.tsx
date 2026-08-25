@@ -1,4 +1,4 @@
-import { ConfirmProvider, confirm, alert } from '@react-toolkit/confirm-dialog';
+﻿import { ConfirmProvider, confirm, alert } from '@react-toolkitshahan348/confirm-dialog';
 
 /**
  * Minimal confirm / alert usage.
