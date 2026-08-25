@@ -1,0 +1,83 @@
+:root {
+  --rt-copy-bg: #0f172a;
+  --rt-copy-fg: #ffffff;
+  --rt-copy-copied-bg: #15803d;
+  --rt-copy-copied-fg: #ffffff;
+  --rt-copy-radius: 8px;
+  --rt-copy-padding-y: 0.5rem;
+  --rt-copy-padding-x: 0.85rem;
+  --rt-copy-gap: 0.4rem;
+  --rt-copy-font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+    sans-serif;
+  --rt-copy-font-size: 0.875rem;
+  --rt-copy-font-weight: 600;
+}
+
+.rt-copy-button {
+  appearance: none;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--rt-copy-gap);
+  box-sizing: border-box;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: var(--rt-copy-radius);
+  padding: var(--rt-copy-padding-y) var(--rt-copy-padding-x);
+  background: var(--rt-copy-bg);
+  color: var(--rt-copy-fg);
+  font-family: var(--rt-copy-font);
+  font-size: var(--rt-copy-font-size);
+  font-weight: var(--rt-copy-font-weight);
+  line-height: 1.2;
+  cursor: pointer;
+  min-height: 2.25rem;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.rt-copy-button:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+
+.rt-copy-button:focus-visible {
+  outline: 2px solid var(--rt-copy-bg);
+  outline-offset: 2px;
+}
+
+.rt-copy-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.rt-copy-button--copied {
+  background: var(--rt-copy-copied-bg);
+  color: var(--rt-copy-copied-fg);
+}
+
+.rt-copy-button--copied:focus-visible {
+  outline-color: var(--rt-copy-copied-bg);
+}
+
+.rt-copy-button__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+}
+
+.rt-copy-button__label {
+  display: inline-block;
+}
+
+.rt-copy-button__live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

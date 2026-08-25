@@ -1,0 +1,104 @@
+:root {
+  --rt-sp-bg: #ffffff;
+  --rt-sp-border: #cbd5e1;
+  --rt-sp-fg: #0f172a;
+  --rt-sp-muted: #64748b;
+  --rt-sp-radius: 10px;
+  --rt-sp-font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+    sans-serif;
+  --rt-sp-font-size: 0.875rem;
+}
+
+.rt-signature-pad {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  font-family: var(--rt-sp-font);
+  font-size: var(--rt-sp-font-size);
+  color: var(--rt-sp-fg);
+  width: max-content;
+  max-width: 100%;
+}
+
+.rt-signature-pad *,
+.rt-signature-pad *::before,
+.rt-signature-pad *::after {
+  box-sizing: border-box;
+}
+
+.rt-signature-pad--disabled {
+  opacity: 0.6;
+}
+
+.rt-signature-pad__canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--rt-sp-border);
+  border-radius: var(--rt-sp-radius);
+  background: var(--rt-sp-bg);
+  background-image: linear-gradient(transparent 0, transparent calc(100% - 2px), #e2e8f0 calc(100% - 2px));
+  background-size: 100% 100%;
+  background-position: bottom;
+  touch-action: none;
+  user-select: none;
+}
+
+.rt-signature-pad__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.rt-signature-pad__btn {
+  appearance: none;
+  border: 1px solid var(--rt-sp-border);
+  background: #ffffff;
+  color: var(--rt-sp-fg);
+  border-radius: 6px;
+  padding: 0.4rem 0.7rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 2.25rem;
+}
+
+.rt-signature-pad__btn:hover:not(:disabled) {
+  background: #f8fafc;
+}
+
+.rt-signature-pad__btn:focus-visible {
+  outline: 2px solid var(--rt-sp-fg);
+  outline-offset: 2px;
+}
+
+.rt-signature-pad__btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.rt-signature-pad__btn--primary {
+  background: var(--rt-sp-fg);
+  color: #ffffff;
+  border-color: transparent;
+}
+
+.rt-signature-pad__btn--primary:hover:not(:disabled) {
+  filter: brightness(1.08);
+  background: var(--rt-sp-fg);
+}
+
+@media (max-width: 480px) {
+  .rt-signature-pad {
+    width: 100%;
+  }
+
+  .rt-signature-pad__canvas {
+    width: 100% !important;
+  }
+
+  .rt-signature-pad__btn {
+    flex: 1;
+  }
+}

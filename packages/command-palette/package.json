@@ -1,0 +1,47 @@
+{
+  "name": "@react-toolkit/command-palette",
+  "version": "0.1.0",
+  "description": "Accessible Cmd+K command palette for React",
+  "license": "MIT",
+  "keywords": ["react", "command-palette", "cmdk", "fuzzy-search"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/react-toolkit/react-toolkit.git",
+    "directory": "packages/command-palette"
+  },
+  "homepage": "https://github.com/react-toolkit/react-toolkit/tree/main/packages/command-palette#readme",
+  "bugs": {
+    "url": "https://github.com/react-toolkit/react-toolkit/issues"
+  },
+  "type": "module",
+  "sideEffects": ["**/*.css"],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "types": "./dist/index.d.ts",
+  "module": "./dist/index.js",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup && node ../../scripts/copy-css.mjs styles.css",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src --max-warnings 0",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf dist"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@react-toolkit/typescript-config": "workspace:*"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

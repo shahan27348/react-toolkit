@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/react-toolkit/react-toolkit/security/advisories/new
+    about: Please report security issues privately via SECURITY.md / GitHub Security Advisories — not as a public issue.
+  - name: Questions & discussion
+    url: https://github.com/react-toolkit/react-toolkit/discussions
+    about: Ask usage questions or discuss ideas in Discussions (if enabled for this repo).

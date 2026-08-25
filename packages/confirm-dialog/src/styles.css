@@ -1,0 +1,144 @@
+:root {
+  --rt-confirm-backdrop: rgba(15, 23, 42, 0.55);
+  --rt-confirm-bg: #ffffff;
+  --rt-confirm-fg: #0f172a;
+  --rt-confirm-muted: #64748b;
+  --rt-confirm-border: #e2e8f0;
+  --rt-confirm-radius: 12px;
+  --rt-confirm-shadow: 0 24px 48px rgba(15, 23, 42, 0.18);
+  --rt-confirm-font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
+    sans-serif;
+  --rt-confirm-btn-bg: #0f172a;
+  --rt-confirm-btn-fg: #ffffff;
+  --rt-confirm-btn-cancel-bg: #f1f5f9;
+  --rt-confirm-btn-cancel-fg: #0f172a;
+  --rt-confirm-btn-destructive-bg: #dc2626;
+  --rt-confirm-btn-destructive-fg: #ffffff;
+  --rt-confirm-z: 10000;
+  --rt-confirm-max-width: 420px;
+  --rt-confirm-padding: 1.25rem;
+  --rt-confirm-gap: 1rem;
+}
+
+.rt-confirm-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--rt-confirm-z);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(1rem, env(safe-area-inset-top)) max(1rem, env(safe-area-inset-right))
+    max(1rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
+  background: var(--rt-confirm-backdrop);
+  box-sizing: border-box;
+}
+
+.rt-confirm-dialog {
+  box-sizing: border-box;
+  width: min(100%, var(--rt-confirm-max-width));
+  max-height: min(90vh, 100%);
+  overflow: auto;
+  padding: var(--rt-confirm-padding);
+  border-radius: var(--rt-confirm-radius);
+  border: 1px solid var(--rt-confirm-border);
+  background: var(--rt-confirm-bg);
+  color: var(--rt-confirm-fg);
+  box-shadow: var(--rt-confirm-shadow);
+  font-family: var(--rt-confirm-font);
+  display: flex;
+  flex-direction: column;
+  gap: var(--rt-confirm-gap);
+}
+
+.rt-confirm-title {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+.rt-confirm-title--sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.rt-confirm-description {
+  margin: 0;
+  color: var(--rt-confirm-muted);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.rt-confirm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.rt-confirm-button {
+  appearance: none;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 0.55rem 0.95rem;
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  min-height: 2.5rem;
+  min-width: 5.5rem;
+}
+
+.rt-confirm-button:focus-visible {
+  outline: 2px solid var(--rt-confirm-btn-bg);
+  outline-offset: 2px;
+}
+
+.rt-confirm-button--default {
+  background: var(--rt-confirm-btn-bg);
+  color: var(--rt-confirm-btn-fg);
+}
+
+.rt-confirm-button--cancel {
+  background: var(--rt-confirm-btn-cancel-bg);
+  color: var(--rt-confirm-btn-cancel-fg);
+}
+
+.rt-confirm-button--destructive {
+  background: var(--rt-confirm-btn-destructive-bg);
+  color: var(--rt-confirm-btn-destructive-fg);
+}
+
+.rt-confirm-button--destructive:focus-visible {
+  outline-color: var(--rt-confirm-btn-destructive-bg);
+}
+
+@media (max-width: 480px) {
+  .rt-confirm-dialog {
+    width: 100%;
+    max-width: none;
+    border-radius: 16px 16px 12px 12px;
+    align-self: flex-end;
+  }
+
+  .rt-confirm-backdrop {
+    align-items: flex-end;
+  }
+
+  .rt-confirm-actions {
+    flex-direction: column-reverse;
+  }
+
+  .rt-confirm-button {
+    width: 100%;
+  }
+}

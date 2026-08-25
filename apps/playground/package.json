@@ -1,0 +1,33 @@
+{
+  "name": "@react-toolkit/playground",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3001",
+    "build": "next build",
+    "start": "next start --port 3001",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-toolkit/activity-log": "workspace:*",
+    "@react-toolkit/command-palette": "workspace:*",
+    "@react-toolkit/confirm-dialog": "workspace:*",
+    "@react-toolkit/copy-button": "workspace:*",
+    "@react-toolkit/file-uploader": "workspace:*",
+    "@react-toolkit/image-compressor": "workspace:*",
+    "@react-toolkit/password-strength": "workspace:*",
+    "@react-toolkit/product-tour": "workspace:*",
+    "@react-toolkit/signature-pad": "workspace:*",
+    "@react-toolkit/toast": "workspace:*",
+    "next": "^15.2.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "typescript": "^5.8.2"
+  }
+}

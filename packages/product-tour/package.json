@@ -1,0 +1,47 @@
+{
+  "name": "@react-toolkit/product-tour",
+  "version": "0.1.0",
+  "description": "Step-by-step product tour and onboarding for React",
+  "license": "MIT",
+  "keywords": ["react", "tour", "onboarding", "tooltip"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/react-toolkit/react-toolkit.git",
+    "directory": "packages/product-tour"
+  },
+  "homepage": "https://github.com/react-toolkit/react-toolkit/tree/main/packages/product-tour#readme",
+  "bugs": {
+    "url": "https://github.com/react-toolkit/react-toolkit/issues"
+  },
+  "type": "module",
+  "sideEffects": ["**/*.css"],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./styles.css": "./dist/styles.css"
+  },
+  "types": "./dist/index.d.ts",
+  "module": "./dist/index.js",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup && node ../../scripts/copy-css.mjs styles.css",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src --max-warnings 0",
+    "typecheck": "tsc --noEmit",
+    "clean": "rimraf dist"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@react-toolkit/typescript-config": "workspace:*"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

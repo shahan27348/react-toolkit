@@ -1,0 +1,65 @@
+name: Feature request
+description: Suggest an improvement or new capability for React Toolkit
+title: "[feat]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome. Please describe the problem you are solving and how a change would help.
+
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package / area
+      description: Where should this feature live?
+      options:
+        - "@react-toolkit/file-uploader"
+        - "@react-toolkit/image-compressor"
+        - "@react-toolkit/product-tour"
+        - "@react-toolkit/command-palette"
+        - "@react-toolkit/toast"
+        - "@react-toolkit/confirm-dialog"
+        - "@react-toolkit/activity-log"
+        - "@react-toolkit/password-strength"
+        - "@react-toolkit/signature-pad"
+        - "@react-toolkit/copy-button"
+        - New package
+        - Monorepo / DX / docs
+      multiple: false
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What problem are you trying to solve? Who benefits?
+      placeholder: As a developer building X, I need Y because Z.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How should this work from an API or UX perspective?
+      placeholder: Describe the API, props, or behavior you would like.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches you tried or considered.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Mockups, prior art, related issues, or links.
+    validations:
+      required: false
